@@ -29,8 +29,6 @@ ai4science/
 │           ├── tip.py
 │           ├── vowels.py
 │           └── water.py
-├── scripts/
-│   └── rename.sh
 ├── .gitignore
 └── README.md
 ```
